@@ -2,23 +2,23 @@
 class Sfm < Formula
   desc "Deploys and manages SuperFly Engine containers"
   homepage "https://docs.superfly.tv/superfly-engine"
-  version "4.6.1"
+  version "4.7.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v4.6.1/sfm-darwin-arm64"
-      sha256 "f97225d9ae2a68143b5a21a6497cc0337035400931289c0529b1bd728ce01655"
+      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v4.7.0/sfm-darwin-arm64"
+      sha256 "5c19b5203b16ac0fcebae61150e124abb8b8e4a9b9ab8d18ec60b264355825c6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v4.6.1/sfm-linux-amd64"
-      sha256 "33d98b8d3d1366c72028052a249c3bb3e99235f0ea42c992c5e5879e44f79dad"
+      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v4.7.0/sfm-linux-amd64"
+      sha256 "8356f39f5c954ad1a3b3eb44e4809100a803dbaf6503a4e580ba53afa6509cb7"
     end
     on_arm do
-      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v4.6.1/sfm-linux-arm64"
-      sha256 "49d53f486e18b0a363ecca1986c033786c6e51c439602c62daff2755a591e415"
+      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v4.7.0/sfm-linux-arm64"
+      sha256 "c97775bac0e2e0e7faebdf33586152aa0d5dfe169b72ff2d2f45518b5ffa1d67"
     end
   end
 
