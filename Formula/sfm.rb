@@ -1,24 +1,24 @@
-# Written by SuperFly-orchestrator's CI on each release: edits here are overwritten.
+# Written by SuperFly Manager's CI on each release: edits here are overwritten.
 class Sfm < Formula
   desc "Deploys and manages SuperFly Engine containers"
   homepage "https://docs.superfly.tv/superfly-engine"
-  version "5.0.0"
+  version "5.0.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v5.0.0/sfm-darwin-arm64"
-      sha256 "b8100a389d8b8a98dc7a4a103d23f184b62854c325dd1f8815725f8227a5bc61"
+      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v5.0.1/sfm-darwin-arm64"
+      sha256 "bed5354127af0051df6b2e4253a6c0f8cf0a7bb7afb89747b5e28cd4bb659739"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v5.0.0/sfm-linux-amd64"
-      sha256 "ede692ea0089facceab3cdc4317f93827c4736aa8e66a807f21ff8201a4fb4b2"
+      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v5.0.1/sfm-linux-amd64"
+      sha256 "684569e46e93b2257e863758ba10edf30b740845047cea1285369e7c389131a9"
     end
     on_arm do
-      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v5.0.0/sfm-linux-arm64"
-      sha256 "b3e05717c85664a5958c68058f1faa4adc938f31fd0f49ee2ea26ed4be11896c"
+      url "https://github.com/SuperFlyTV/SuperFly-releases/releases/download/manager-v5.0.1/sfm-linux-arm64"
+      sha256 "6352962f3897ae1b59fb88bad4ef724bf79e82a62ed3afb3a280f237defc864b"
     end
   end
 
